@@ -1,4 +1,16 @@
 {
-  "status": "working",
-  "version": "1.1.5"
+  "status": "updating",
+  "version": "1.0.0",
+  "reason": "We are bringing some christmas spirit to ur script!",
+  "eta": "About 30 minutes",
+  "endsAt": 1797973200,
+  "update": {
+    "title": "Christmas!",
+    "changes": [
+      "New christmas Tab",
+      "8-bit Christmas theme",
+      "Retro Christmas notifications",
+      "And more!"
+    ]
+  }
 }
